@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>決断の行方 — Webプロトタイプ</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>決断の行方 〜隔離と共生のはざまで〜</h1>
+    <div id="setup" class="card">
+      <h2>プレイヤー登録</h2>
+      <input id="playerName" placeholder="プレイヤー名を入力" />
+      <select id="roleSelect"></select>
+      <button id="addPlayer">プレイヤー追加</button>
+      <div id="playersList"></div>
+      <button id="startGame" class="primary">ゲーム開始</button>
+    </div>
+
+    <div id="game" class="hidden">
+      <div class="topbar">
+        <div id="roundInfo">ラウンド: <span id="roundNum">1</span></div>
+        <div id="scores"></div>
+      </div>
+      <div id="eventCard" class="card">
+        <h2 id="eventTitle"></h2>
+        <p id="eventDesc"></p>
+      </div>
+      <div id="choiceArea" class="card">
+        <h3>あなたの選択</h3>
+        <button class="choiceBtn" data-choice="A">A：社会的に安全（人権制約）</button>
+        <button class="choiceBtn" data-choice="B">B：リスクはあるが人を守る</button>
+        <button class="choiceBtn" data-choice="C">C：判断を避ける</button>
+        <textarea id="reason" placeholder="選んだ理由（任意）"></textarea>
+        <div id="actionArea">
+          <button id="submitChoice" class="primary">決定して次へ</button>
+          <button id="openVote">共感投票を開く</button>
+        </div>
+      </div>
+
+      <div id="voteModal" class="modal hidden">
+        <div class="modalContent">
+          <h3>共感投票</h3>
+          <div id="voteList"></div>
+          <button id="closeVote">閉じる</button>
+        </div>
+      </div>
+
+      <div id="endScreen" class="card hidden">
+        <h2>ゲーム終了</h2>
+        <div id="finalScores"></div>
+        <button id="restart">最初から</button>
+      </div>
+    </div>
+
+    <footer>
+      <small>プロトタイプ：ローカル/ブラウザで動きます。オンライン公開は別途ホスティングが必要です。</small>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

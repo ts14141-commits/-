@@ -1,0 +1,16 @@
+*{box-sizing:border-box;font-family: -apple-system, "Hiragino Kaku Gothic ProN", "Meiryo", "Noto Sans JP", sans-serif;}
+body{background:#f3f6f9;color:#222;margin:0;padding:24px;}
+.container{max-width:900px;margin:0 auto;}
+.card{background:white;padding:16px;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,0.06);margin-bottom:16px;}
+.hidden{display:none;}
+.primary{background:#1976d2;color:white;border:none;padding:8px 12px;border-radius:6px;cursor:pointer;}
+button{cursor:pointer;}
+input, select, textarea{width:100%;padding:8px;margin-top:8px;border:1px solid #ddd;border-radius:6px;}
+.choiceBtn{display:block;width:100%;margin:6px 0;padding:10px;border-radius:6px;border:1px solid #ccc;background:#fafafa;text-align:left;}
+.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;}
+#playersList div{padding:6px;border-bottom:1px solid #eee;}
+.modal{position:fixed;left:0;top:0;right:0;bottom:0;background:rgba(0,0,0,0.4);display:flex;align-items:center;justify-content:center;}
+.modalContent{background:white;padding:16px;border-radius:8px;width:90%;max-width:480px;}
+#scores{font-size:14px;}
+textarea{min-height:60px;}
+footer{margin-top:12px;text-align:center;color:#666;}
